@@ -1,0 +1,33 @@
+{
+  "agents": [
+    {
+      "agent_id": "698b13f9539fe9e46a62432e",
+      "name": "Calendar Assistant Agent",
+      "type": "single",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [
+        "GOOGLECALENDAR_LIST_CALENDARS",
+        "GOOGLECALENDAR_FIND_EVENT",
+        "GOOGLECALENDAR_CREATE_EVENT",
+        "GOOGLECALENDAR_FIND_FREE_SLOTS"
+      ],
+      "tool_source": "composio",
+      "has_composio_tools": true,
+      "composio_app": "googlecalendar"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+      {"id": "calendar_assistant_agent", "type": "Agent", "label": "Calendar Assistant Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Response", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "calendar_assistant_agent"},
+      {"source": "calendar_assistant_agent", "target": "output_node"}
+    ]
+  }
+}

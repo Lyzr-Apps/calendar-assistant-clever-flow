@@ -1,0 +1,29 @@
+{
+  "agent_name": "Calendar Assistant Agent",
+  "agent_id": "698b13f9539fe9e46a62432e",
+  "test_input": "What meetings do I have scheduled for this week?",
+  "response": {
+    "status": "error",
+    "result": {
+      "summary": "I couldn't find any connected Google Calendar account to retrieve your meetings for this week.",
+      "data": {
+        "action_type": "view_schedule",
+        "events": []
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Calendar Assistant Agent",
+      "timestamp": "2024-06-10T18:12:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.action_type": "string",
+    "result.data.events": "array",
+    "result.items": "array"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "Calendar Assistant Agent",
+  "agent_id": "698b13f9539fe9e46a62432e",
+  "test_message": "What meetings do I have scheduled for this week?",
+  "expected_purpose": "Conversational calendar assistant that reads Google Calendar schedules, creates events, and analyzes patterns",
+  "timestamp": "2026-02-10T11:19:10.560025",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "summary": "I couldn't find any connected Google Calendar account to retrieve your meetings for this week.",
+      "data": {
+        "action_type": "view_schedule",
+        "events": []
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Calendar Assistant Agent",
+      "timestamp": "2024-06-10T18:12:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"summary\": \"I couldn't find any connected Google Calendar account to retrieve your meetings for this week.\",\n    \"data\": {\n      \"action_type\": \"view_schedule\",\n      \"events\": []\n    },\n    \"items\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Calendar Assistant Agent\",\n    \"timestamp\": \"2024-06-10T18:12:00Z\"\n  }\n}"
+}
